@@ -1,0 +1,6 @@
+{
+  "name": "Folio Quotes",
+  "description": "A literary quote generator and persistent commonplace archive with topic filtering, duplicate prevention, and social sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
